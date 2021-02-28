@@ -1,1 +1,1 @@
-Welcome to the ohmysh wiki!
+[Wiki: https://ohmysh.github.io/ohmysh](https://ohmysh.github.io/ohmysh)
