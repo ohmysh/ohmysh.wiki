@@ -1,0 +1,1 @@
+[Wiki/Docs](https://ohmysh.github.io/ohmysh)
