@@ -1,1 +1,1 @@
-[Wiki: https://ohmysh.github.io/ohmysh](https://ohmysh.github.io/ohmysh)
+[Wiki: https://ohmysh.github.io/docs](https://ohmysh.github.io/docs)
